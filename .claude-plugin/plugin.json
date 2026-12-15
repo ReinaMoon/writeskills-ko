@@ -1,0 +1,33 @@
+{
+  "name": "writeskills-ko",
+  "displayName": "WriteSkills",
+  "description": "47 Korean Claude Agent Skills for work documents, blogs, resumes, books, and fiction. Instructions in Korean, output in natural Korean without AI tone.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Juyoung Moon",
+    "url": "https://github.com/ReinaMoon"
+  },
+  "homepage": "https://github.com/ReinaMoon/writeskills-ko",
+  "repository": "https://github.com/ReinaMoon/writeskills-ko",
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "korean",
+    "writing",
+    "skills",
+    "documentation",
+    "fiction"
+  ],
+  "skills": [
+    "./skills/01-writing",
+    "./skills/02-book",
+    "./skills/03-novel",
+    "./skills/04-lecture",
+    "./skills/05-research",
+    "./skills/06-wiki",
+    "./skills/07-bizplan",
+    "./skills/08-it-docs",
+    "./skills/09-image",
+    "./skills/10-edit",
+    "./skills/11-career"
+  ]
+}
